@@ -5,12 +5,12 @@
 class Stripe < Formula
   desc "Stripe CLI utility"
   homepage "https://stripe.com"
-  version "1.56.2"
+  version "1.56.3"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/stripe/stripe-cli/releases/download/v1.56.2/stripe_1.56.2_mac-os_x86_64.tar.gz"
-    sha256 "b879b8c6adb354142fc67e23e28cac3a4b66f4d83175e21487878356c8e84d17"
+    url "https://github.com/stripe/stripe-cli/releases/download/v1.56.3/stripe_1.56.3_mac-os_x86_64.tar.gz"
+    sha256 "c51e7208ae4013943356020c134dae5cba7747c40f2bb7eba89620da91be663a"
 
     define_method(:install) do
       bin.install "stripe"
@@ -32,8 +32,8 @@ class Stripe < Formula
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/stripe/stripe-cli/releases/download/v1.56.2/stripe_1.56.2_mac-os_arm64.tar.gz"
-    sha256 "62c519d69146920a3156a64c77e3718cb3cd55e904a33a6fc6ea0eefbbadab3f"
+    url "https://github.com/stripe/stripe-cli/releases/download/v1.56.3/stripe_1.56.3_mac-os_arm64.tar.gz"
+    sha256 "81b32eec64c2892858fa98a4989df6a63a0c101d24233b41220a5acbffb41388"
 
     define_method(:install) do
       bin.install "stripe"
